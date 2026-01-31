@@ -72102,3 +72102,603 @@
 [DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
 [Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
 [DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
+[Events List]: GameStart, MinionsSpawning, ChampionKill, FirstBlood
+[DEBUG] First Event: {"EventID":0,"EventName":"GameStart","EventTime":0}
